@@ -149,3 +149,5 @@ Delete in this order:
 ---
 
 ⚡ This architecture allows two public subnets in different VPCs to communicate privately via **VPC Peering** while both still have internet access.
+
+## AUTHOR : SUYASH DAHITULE
